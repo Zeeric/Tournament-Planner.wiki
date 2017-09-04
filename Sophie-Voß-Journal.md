@@ -8,4 +8,4 @@ Installing GitHub tools and reading the papers for the project.
 ### 04.September '17 12am to 3pm
 Continue the exmaple.
 
-## Total: 5,5 Hours
+## Total: 5.5 Hours
