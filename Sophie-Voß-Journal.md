@@ -5,7 +5,11 @@ Setup an Example for the tournament web page. Write notes for the concept.
 ### 03. September '17 6pm to 7pm
 Installing GitHub tools and reading the papers for the project.
 
-### 04.September '17 12am to 3pm & 4.20pm to 5.40pm
-Continue the exmaple. First Video Meeting.
+### 04.September '17 12am to 3pm & 4:20pm to 5:40pm
+Continue the exmaple. 
+First Video Meeting.
 
-## Total: 6 Hours 50 Minutes
+### 05.September '17 10:30am to 11:30am
+installing VirtualBox, Vagrant.
+
+## Total: 7 Hours 50 Minutes
