@@ -1,6 +1,6 @@
 # 1st Week
 ### 01. September '17 11am to 12:30am
-Setup an Example for the tournament webpage. Write notes for the concept. 
+Setup an Example for the tournament web page. Write notes for the concept. 
 
 ### 03. September '17 6pm to 7pm
 Installing GitHub tools and reading the papers for the project.
@@ -13,4 +13,8 @@ First Video Meeting.
 installing VirtualBox, Vagrant.
 Second video meeting, talking about the features & tools.
 
-## Total: 9 Hours 50 Minutes
+### 06.September '17 3pm to 5.30pm
+Video meeting for 20 minutes, updating each other.
+Mockup the screens with some details. 
+
+## Total: 12 Hours 20 Minutes
