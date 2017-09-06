@@ -2,7 +2,11 @@
 
 ## Technical Strengths
 
+**Eric Z.**: Eric is a student at Grand Valley State University majoring in Computer Science and minoring in Data Science and Mathematics. Post graduation, he looks to apply his skills in working with databases. With multiple internships covering a wide range of roles, he brings a wide breadth of knowledge to the project. His strongest skills are in languages like Java and Python, in databases (SQL and MongoDB), and in native mobile development (iOS and Android development).
+
 ## Areas of Anticipated Growth
+
+**Eric Z.**: I have had little experience in using Git as a team, so more active collaboration between team members to avoid stepping on one another's toes will be important. Additionally, I have done very little when it comes to web development, most of it being very simple in scope. So a deeper look into those practices will provide a good learning opportunity. Lastly, my experience on front-end development is sorely lacking. My previous experience primarily consists of adding a temporary addition of UI elements to allow testing of features in the back end.
 
 # Project Description
 
