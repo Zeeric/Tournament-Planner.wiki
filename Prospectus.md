@@ -11,6 +11,11 @@ familiar with front end web development using HTML/CSS.
 
 **Joseph Gravlin**: Joseph is a student at Grand Valley State University majoring in Computer Science with a minor in Mathematics. __TODO__
 
+**Sophie V.**: Sophie is a student at the University of Applied Sciences Hanover. 
+Before studying, she worked a with HTML and CSS. 
+In the former semester, she learned a lot about the basic Java, C, C++ and SQL and applied it in many team projects. She visited the module Web-Technologies, where HTML, CSS, PHP, JavaScript and multiple other using tools were taught.
+Besides the University she started working in a Startup for an Onlineshop.
+
 ## Areas of Anticipated Growth
 
 **Eric Z.**: I have had little experience in using Git as a team, so more active collaboration between team members to avoid stepping on one another's toes will be important. Additionally, I have done very little when it comes to web development, most of it being very simple in scope. So a deeper look into those practices will provide a good learning opportunity. Lastly, my experience on front-end development is sorely lacking. My previous experience primarily consists of adding a temporary addition of UI elements to allow testing of features in the back end.
@@ -22,6 +27,7 @@ software git/GitHub with the ZenHub addon in combination with the Scrum framewor
 
 **Joseph Gravlin**: __TODO__
 
+**Sophie V.**: I'm a beginner with GitHub, so I want to be more familiar with it. The Bootstrap toolkit is new for me, therefore I need to learn how to work with it and I want to have a deeper look inside the Web-Technologies I've learned this summer. Overall I'm curious to work with an international team, that doesn't meet in person (in the beginning).
 
 # Project Description
 
