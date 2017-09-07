@@ -16,5 +16,6 @@ Second video meeting, talking about the features & tools.
 ### 06.September '17 3pm to 5.30pm
 Video meeting for 20 minutes, updating each other.
 Mockup the screens with some details. 
+![Mockup](http://abload.de/img/bildschirmfoto2017-09p6kvl.png)
 
 ## Total: 12 Hours 20 Minutes
