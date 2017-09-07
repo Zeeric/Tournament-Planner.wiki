@@ -13,8 +13,11 @@ Evaluate relevant ethical principles for the prospectus.<br>
 Team meeting over skype, discussing the prospectus contents.<br>
 
 <b>06. Sep. 2017 (1.5 hour):</b> <br>
-Complete GitHub bootcamp <br>
+Complete git-bootcamp <br>
 ![](https://abload.de/img/2017-09-06-123025_102w0ah9.png)<br>
 
+<b>07. Sep. 2017 (1 hour):</b> <br>
+Prospectus meeting over skype, discuss further details afterwards.
+
 <br>
-<h3>Total: 9 hours </h3>
+<h3>Total: 10 hours </h3>
