@@ -28,4 +28,9 @@ Initial team meeting over skype
 
 Prospectus meeting and post meeting discussion of feedback
 
-## Total Time: 9.5 hours
+**Sept 8 (1 hour):**
+
+Completed Git Bootcamp
+![Bootcamp Screenshot](https://i.imgur.com/c89zodf.png)
+
+## Total Time: 10.5 hours
