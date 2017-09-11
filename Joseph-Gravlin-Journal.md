@@ -14,3 +14,7 @@
 ## 2017.09.06  ()
 - Conference call with group. (20 min)
 - Research [xoco70/laravel-tournaments](https://github.com/xoco70/laravel-tournaments) and debug integration of demo into project.  (1.5 hours)
+
+## 2017.09.11 (1 hour)
+- Complete git-bootcamp.
+![git-bootcamp.log.png](https://vgy.me/DhG6Er.png)
