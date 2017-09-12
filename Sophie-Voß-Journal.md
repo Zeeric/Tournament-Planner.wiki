@@ -21,4 +21,7 @@ Mockup the screens with some details.
 ### 07.September '17 1pm to 1:30pm
 Edit the prospectus.
 
+### 12.September '17 11am to 11:10am
+![bootcamp-pic](https://abload.de/img/bildschirmfoto2017-0938szm.png)
+
 ## Total: 12 Hours 50 Minutes
