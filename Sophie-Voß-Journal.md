@@ -24,4 +24,7 @@ Edit the prospectus.
 ### 12.September '17 11am to 11:10am
 ![bootcamp-pic](https://abload.de/img/bildschirmfoto2017-0938szm.png)
 
-## Total: 12 Hours 50 Minutes
+### 19.September '17 4pm to 5:30pm
+working on the feasibility altogether.
+
+## Total: 14 Hours 20 Minutes
