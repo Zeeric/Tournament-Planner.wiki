@@ -21,9 +21,11 @@ Mockup the screens with some details.
 ### 07.September '17 1pm to 1:30pm
 Edit the prospectus.
 
+# 2nd Week
 ### 12.September '17 11am to 11:10am
 ![bootcamp-pic](https://abload.de/img/bildschirmfoto2017-0938szm.png)
 
+# 3rd Week
 ### 19.September '17 4pm to 5:30pm
 working on the feasibility altogether.
 
