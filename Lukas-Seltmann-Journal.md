@@ -26,5 +26,11 @@ Prospectus meeting over skype, discuss further details afterwards.<br>
 <b>19. Sep. 2017 (2 hour):</b> <br>
 Team meeting, discuss contents of Feasibility Study, research front end technology <br>
 
+<b>21. Sep. 2017 (6 hours):</b> <br>
+Set up/configure/test out Vagrant with Laravel Homestead. <br> 
+
+<b>21. Sep. 2017 (0.5 hour):</b> <br>
+Project Meeting over skype. <br>
+
 <br>
-<h3>Total: 12 hours </h3>
+<h3>Total: 18.5 hours </h3>
