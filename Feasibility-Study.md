@@ -28,6 +28,7 @@ Sophie
 ### Back
 Eric
 * Previous development experience with database structures and access.
+
 Lukas
 * Knowledge of web backend, good with advanced datastructures
 
