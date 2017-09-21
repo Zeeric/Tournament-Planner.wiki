@@ -1,4 +1,3 @@
-# Feasibility Study
 ## Languages and Libraries
 ### Framework: Laravel
 * Our Tournament Planner application will be built on Laravel, an MVC framework for PHP. Requirements
