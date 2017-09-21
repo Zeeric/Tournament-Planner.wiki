@@ -6,7 +6,7 @@
 * For HTML, CSS and JS
 * Plugins build on JQuery
 
-Framework: Vue.js
+### Framework: Vue.js
 * For building UI
 
 ## Languages:
