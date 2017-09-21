@@ -38,7 +38,7 @@ Lukas
 * * Homepage
 * * Authentication
 * * * Login
-* * Register
+* * * Register
 * * Profile
 * * Create
 * * Bracket
