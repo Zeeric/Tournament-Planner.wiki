@@ -35,39 +35,39 @@ Lukas
 ## Sprint Plan
 ### Milestone 1
 * Scaffold individual views as html with bootstrap classes.
-* Homepage
-* Authentication
-* Login
-* Register
-* Profile
-* Create
-* Bracket
+* * Homepage
+* * Authentication
+* * * Login
+* * Register
+* * Profile
+* * Create
+* * Bracket
 * Finalize data schema
-* Create migrations each table/model
-* Create backend data models
+* * Create migrations each table/model
+* * Create backend data models
 * Implement RESTful API
 * Build simple tournament case
-* Single elimination
-* Small, fixed size
+* * Single elimination
+* * Small, fixed size
 ### Milestone 2
 * Expand tournament features
-* Modify size
-* Bracket layout (by-round placement)
-* Match stats
-* Teams in a round (not just 1v1 matches)
+* * Modify size
+* * Bracket layout (by-round placement)
+* * Match stats
+* * Teams in a round (not just 1v1 matches)
 * Create user/team profiles
-* Features based upon ‘role’ in a given tournament
+* * Features based upon ‘role’ in a given tournament
 * Implement basic search feature for tournaments
-* Name
-* Type
-* Date
+* * Name
+* * Type
+* * Date
 ### Milestone 3
 * Further improved tournament features
-* Types of tournaments
-* Double Elimination
-* Round Robin
-* Private vs public tournaments
-* User invitations
+* * Types of tournaments
+* * * Double Elimination
+* * * Round Robin
+* * Private vs public tournaments
+* * * User invitations
 * Mobile UI
 
 ## Work Policies
