@@ -18,7 +18,9 @@ Framework: Vue.js
 * HTML
 * CSS
 * JavaScript
-* User Interface
+
+## User Interface
+![Mockup](http://abload.de/img/bildschirmfoto2017-09p6kvl.png)
 
 ## Division of Labor
 ### Front
@@ -74,3 +76,4 @@ We will use a modified form of the gitflow branching model, comprised of `develo
 In order to ensure consistency in development environments among each collaborator, the project utilizes Vagrant + Laravel Homestead.
 
 ## Preliminary DB Structure
+![DB Structure](https://abload.de/img/bildschirmfoto2017-09o9ldn.png)
