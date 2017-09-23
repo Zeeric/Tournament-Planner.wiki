@@ -32,4 +32,4 @@ working on the feasibility altogether.
 ### 21.September '17 4pm to 5pm
 Skype Presentation &  Feasibility Study
 
-## Total: 14 Hours 20 Minutes
+## Total: 15 Hours 20 Minutes
