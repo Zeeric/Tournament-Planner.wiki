@@ -29,4 +29,7 @@ Edit the prospectus.
 ### 19.September '17 4pm to 5:30pm
 working on the feasibility altogether.
 
+### 21.September '17 4pm to 5pm
+Skype Presentation &  Feasibility Study
+
 ## Total: 14 Hours 20 Minutes
