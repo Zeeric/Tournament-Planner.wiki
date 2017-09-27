@@ -32,5 +32,10 @@ Set up/configure/test out Vagrant with Laravel Homestead. <br>
 <b>21. Sep. 2017 (0.5 hour):</b> <br>
 Project Meeting over skype. <br>
 
+<h1>week 5</h1>
+
+<b>27. Sep. 2017 (2 hour):</b> <br>
+Research possible ways of storing tournament trees in a realational database.<br>
+
 <br>
-<h3>Total: 18.5 hours </h3>
+<h3>Total: 20.5 hours </h3>
