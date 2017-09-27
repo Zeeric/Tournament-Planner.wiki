@@ -35,7 +35,7 @@ Project Meeting over skype. <br>
 <h1>week 5</h1>
 
 <b>27. Sep. 2017 (2 hour):</b> <br>
-Research possible ways of storing tournament trees in a realational database.<br>
+Research possible ways of storing tournament trees in a relational database.<br>
 
 <br>
 <h3>Total: 20.5 hours </h3>
