@@ -42,10 +42,13 @@ Scaffold individual views as html with bootstrap classes.
 * Profile
 * Create
 * Bracket
+
 Finalize data schema
 * Create migrations each table/model
 * Create backend data models
+
 Implement RESTful API
+
 Build simple tournament case
 * Single elimination
 * Small, fixed size
@@ -55,8 +58,10 @@ Expand tournament features
 * Bracket layout (by-round placement)
 * Match stats
 * Teams in a round (not just 1v1 matches)
+
 Create user/team profiles
 * Features based upon ‘role’ in a given tournament
+
 Implement basic search feature for tournaments
 * Name
 * Type
@@ -68,6 +73,7 @@ Further improved tournament features
 * * Round Robin
 * Private vs public tournaments
 * * User invitations
+
 Mobile UI
 
 ## Work Policies
