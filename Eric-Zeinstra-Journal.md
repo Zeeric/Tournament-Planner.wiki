@@ -33,4 +33,26 @@ Prospectus meeting and post meeting discussion of feedback
 Completed Git Bootcamp
 ![Bootcamp Screenshot](https://i.imgur.com/c89zodf.png)
 
-## Total Time: 10.5 hours
+### Week 3: Sept 10 - Sept 16
+
+**Sept 15 (2 hours):**
+
+Worked on getting development environment set up with limited success
+
+### Week 4: Sept 17 - Sept 23
+
+**Sept 19 (1.5 hours):**
+
+Team meeting to work of Feasibility Study
+
+**Sept 20 (4 hours):**
+
+Continued working on Feasibility Study and fixing development environment issues with Joseph
+
+ ### Week 5: Sept 24 - Sept 30
+
+**Sept 27 (1.5 hours):**
+
+Set up development environment on desktop computer
+
+## Total Time: 19.5 hours
