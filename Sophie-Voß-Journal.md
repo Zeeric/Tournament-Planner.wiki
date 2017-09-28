@@ -32,4 +32,11 @@ working on the feasibility altogether.
 ### 21.September '17 4pm to 5pm
 Skype Presentation &  Feasibility Study
 
-## Total: 15 Hours 20 Minutes
+#4th Week
+### 25.September '17 4pm to 5pm
+Tutorial for Vue.js
+
+### 28. September '17 10am to 1pm
+Final install vagrant, do more tutorials for vue.js and bootstrap
+
+## Total: 19 Hours 20 Minutes
