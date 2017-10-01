@@ -36,7 +36,12 @@ Skype Presentation &  Feasibility Study
 ### 25.September '17 4pm to 5pm
 Tutorial for Vue.js
 
-### 28. September '17 10am to 1pm
+### 28.September '17 10am to 1pm & 6pm to 6.30pm
 Final install vagrant, do more tutorials for vue.js and bootstrap
+Skype Meeting
 
-## Total: 19 Hours 20 Minutes
+#5th Week
+### 01.Oktober '17 4pm to 8pm
+talking about the DB structure, edit ZenHub with Milestone 1, hard-coding HTML pages for the beginning
+
+## Total: 23 Hours 50 Minutes
