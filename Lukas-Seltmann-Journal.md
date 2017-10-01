@@ -37,5 +37,11 @@ Project Meeting over skype. <br>
 <b>27. Sep. 2017 (2 hour):</b> <br>
 Research possible ways of storing tournament trees in a relational database.<br>
 
+<b>30. Sep. 2017 (2.5 hour):</b> <br>
+Experiment with Laravel migrations, find a way to connect to the database inside the laravel homestead vagrant box<br>
+
+<b>1. Oct. 2017 (6 hour):</b> <br>
+Develop a more detailed database schema that allows joining tournaments before joining teams. Continue reading laravel documentation about database migrations and eloquentORM. Update and fix local machine to work with newest develop branch.<br>
+
 <br>
-<h3>Total: 20.5 hours </h3>
+<h3>Total: 29 hours </h3>
