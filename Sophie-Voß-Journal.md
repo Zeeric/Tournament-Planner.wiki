@@ -44,4 +44,7 @@ Skype Meeting
 ### 01.Oktober '17 4pm to 8pm
 talking about the DB structure, edit ZenHub with Milestone 1, hard-coding HTML pages for the beginning
 
-## Total: 23 Hours 50 Minutes
+### 03.Oktober '17 12 am to 5pm
+continue coding the html page with bootstrap.
+
+## Total: 28 Hours 50 Minutes
