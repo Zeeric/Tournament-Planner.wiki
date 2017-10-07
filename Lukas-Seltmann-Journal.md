@@ -46,7 +46,10 @@ Develop a more detailed database schema that allows joining tournaments before j
 <h1>week 6</h1>
 
 <b>5. Oct. 2017 (2 hour):</b> <br>
-Set up database migrations to initialize the DB schema on startup.<br>
+Create database migrations for all tables to initialize the DB schema on startup.<br>
+
+<b>7. Oct. 2017 (4 hour):</b> <br>
+Write active record classes/eloquent models for all tables (+ define relationships between them)<br>
 
 <br>
-<h3>Total: 31 hours </h3>
+<h3>Total: 35 hours </h3>
