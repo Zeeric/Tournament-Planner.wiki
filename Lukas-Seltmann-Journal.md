@@ -46,7 +46,7 @@ Develop a more detailed database schema that allows joining tournaments before j
 <h1>week 6</h1>
 
 <b>5. Oct. 2017 (2 hour):</b> <br>
-Research how to and set up database migrations to initialize the DB schema on startup.<br>
+Set up database migrations to initialize the DB schema on startup.<br>
 
 <br>
 <h3>Total: 31 hours </h3>
