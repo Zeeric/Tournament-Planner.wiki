@@ -11,10 +11,10 @@ Prepare and hold group meeting over skype.<br>
 <b>05. Sep. 2017 (1 hour):</b> <br>
 Evaluate relevant ethical principles for the prospectus.<br>
 
-<b>05. Sep. 2017 (2 hour):</b> <br>
+<b>05. Sep. 2017 (2 hours):</b> <br>
 Team meeting over skype, discussing the prospectus contents.<br>
 
-<b>06. Sep. 2017 (1.5 hour):</b> <br>
+<b>06. Sep. 2017 (1.5 hours):</b> <br>
 Complete git-bootcamp <br>
 ![](https://abload.de/img/pic62scm.png)<br>
 
@@ -23,7 +23,7 @@ Prospectus meeting over skype, discuss further details afterwards.<br>
 
 <h1>week 4</h1>
 
-<b>19. Sep. 2017 (2 hour):</b> <br>
+<b>19. Sep. 2017 (2 hours):</b> <br>
 Team meeting, discuss contents of Feasibility Study, research front end technology <br>
 
 <b>21. Sep. 2017 (6 hours):</b> <br>
@@ -34,21 +34,21 @@ Project Meeting over skype. <br>
 
 <h1>week 5</h1>
 
-<b>27. Sep. 2017 (2 hour):</b> <br>
+<b>27. Sep. 2017 (2 hours):</b> <br>
 Research possible ways of storing tournament trees in a relational database.<br>
 
-<b>30. Sep. 2017 (2.5 hour):</b> <br>
+<b>30. Sep. 2017 (2.5 hours):</b> <br>
 Experiment with Laravel migrations, find a way to connect to the database inside the laravel homestead vagrant box<br>
 
-<b>1. Oct. 2017 (6 hour):</b> <br>
+<b>1. Oct. 2017 (6 hours):</b> <br>
 Develop a more detailed database schema that allows joining tournaments before joining teams. Continue reading laravel documentation about database migrations and eloquentORM. Update and fix local machine to work with newest develop branch.<br>
 
 <h1>week 6</h1>
 
-<b>5. Oct. 2017 (2 hour):</b> <br>
+<b>5. Oct. 2017 (2 hours):</b> <br>
 Create database migrations for all tables to initialize the DB schema on startup.<br>
 
-<b>7. Oct. 2017 (4 hour):</b> <br>
+<b>7. Oct. 2017 (4 hours):</b> <br>
 Write active record classes/eloquent models for all tables<br>
 
 <br>
