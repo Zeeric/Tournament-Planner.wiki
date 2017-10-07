@@ -49,7 +49,7 @@ Develop a more detailed database schema that allows joining tournaments before j
 Create database migrations for all tables to initialize the DB schema on startup.<br>
 
 <b>7. Oct. 2017 (4 hour):</b> <br>
-Write active record classes/eloquent models for all tables (+ define relationships between them)<br>
+Write active record classes/eloquent models for all tables<br>
 
 <br>
 <h3>Total: 35 hours </h3>
