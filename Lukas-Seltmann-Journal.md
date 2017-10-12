@@ -51,5 +51,10 @@ Create database migrations for all tables to initialize the DB schema on startup
 <b>7. Oct. 2017 (4 hours):</b> <br>
 Write active record classes/eloquent models for all tables<br>
 
+<h1>week 7</h1>
+
+<b>12. Oct. 2017 (2 hours):</b> <br>
+Discuss current progress with team and hold sprint1 skype presentation.<br>
+
 <br>
-<h3>Total: 35 hours </h3>
+<h3>Total: 37 hours </h3>
