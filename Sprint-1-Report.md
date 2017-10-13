@@ -11,7 +11,8 @@ To achieve a solid foundation for the persistence layer of our application we pl
 Furthermore we planned to set up active record classes (in this case eloquentORM models) for all tables to be able to work with Laravel's efficient query builder in the future.
 
 **UI Design**<br>
-//TODO
+First we mockup the structure of the web page, which is very important to see what functions we need in the front and back-end. After mocking up the structure, we start programming the html-pages we need in the beginning for testing the back-end and communication of front and back-end. 
+The model now is more a sketch and needs to put in more UI and UX designs.
 
 ## Progress Reflection
 **Database**<br>
