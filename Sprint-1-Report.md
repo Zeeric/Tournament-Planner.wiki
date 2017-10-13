@@ -1,0 +1,37 @@
+## Introduction
+The goal of our team is to develop a Tournament-Planner Web-App that features responsive design, allowing (single-elimination) tournaments to be set up with ease.
+This report depicts the progress after the first sprint and outlines encountered problems as well as our plans for sprint 2.
+
+## Intended Progress
+**Front-/Back end communication**<br>
+//TODO
+
+**Database**<br>
+To achieve a solid foundation for the persistence layer of our application we planned to set up migrations in combination with the schema builder of Laravel(our PHP Framework). This would guarantee a functional database on start-up and allow future modifications of the database to be feasible by adding migrations. 
+Furthermore we planned to set up active record classes (in this case eloquentORM models) for all tables to be able to work with Laravel's efficient query builder in the future.
+
+**UI Design**<br>
+//TODO
+
+## Progress Reflection
+**Database**<br>
+Before starting to set up the actual database, we decided to scratch the intitial preliminary database schema and develop a new one that fits our more specific requirements. Implementing all tables and relations via migrations required more research, but could be done with no issues. While creating models for our tables we encountered a problem regarding composite primary keys, but could solve it by making changes to the affected tables.
+
+## Problems encountered
+**Missing support for composite primary keys**<br>
+eloquentORM, the active record implementation of laravel, does not support composite primary keys, which required us to rethink some aspects of the database schema and change it via migrations. 
+
+**Laravel Homestead set up**<br>
+Setting up Laravel Homestead as the development environment for our project turned out to be fairly complex to manage on a per project basis and sparked some problems, espacially at the beginning of the sprint.
+
+**Team member left**<br>
+During the final week of the sprint Eric left us without any contribution in the form of solving assigned issues.  
+
+## Projected Progress
+//TODO
+
+## Status of burn down chart
+//TODO
+
+## Conclusion
+During the first sprint we came to the conclusion, that we need to be more clear when assigning tasks and hold team meetings more frequently when problems arise. We will have to scale back the project as a whole for it to be manageable with a team of three.
