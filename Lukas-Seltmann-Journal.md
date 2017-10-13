@@ -56,5 +56,8 @@ Write active record classes/eloquent models for all tables<br>
 <b>12. Oct. 2017 (2 hours):</b> <br>
 Discuss current progress with team and hold sprint1 skype presentation.<br>
 
+<b>13. Oct. 2017 (2 hours):</b> <br>
+Write up parts of the sprint 1 report.<br>
+
 <br>
-<h3>Total: 37 hours </h3>
+<h3>Total: 39 hours </h3>
