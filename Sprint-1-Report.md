@@ -25,6 +25,9 @@ eloquentORM, the active record implementation of Laravel, does not support compo
 ### Laravel Homestead set up
 Setting up Laravel Homestead as the development environment for our project turned out to be fairly complex to manage on a per project basis and sparked some problems, especially at the beginning of the sprint.
 
+### Learning Vue.js
+Considerable time was spent becoming familiar with the Vue.js documentation. Although some members of the group have had some exposure to Vue.js in the past, our plans to create a SPA required additional time investments that proved to be more than was originally anticipated.
+
 ### Team member left
 During the final week of the sprint Eric left us without any contribution in the form of solving assigned issues.  
 
