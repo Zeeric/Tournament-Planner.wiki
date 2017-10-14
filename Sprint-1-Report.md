@@ -32,7 +32,7 @@ Considerable time was spent becoming familiar with the Vue.js documentation. Alt
 During the final week of the sprint Eric left us without any contribution in the form of solving assigned issues.  
 
 ## Projected Progress
-//TODO
+For the next sprint, we plan to have the frontend UI/UX largely finalized, with further refinements to the tournament tree component planned for the following sprint. The components which are essential to the functioning of the application, namely the forms for creation/editing of tournaments, users, and teams, will be functional. We will begin development of the more involved components of the UI/UX, namely the graphical representation of tournaments. Additionally, we will begin implementing the tournament scheduling algorithm on the backend.
 
 ## Status of burn down chart
 //TODO
