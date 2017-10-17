@@ -32,7 +32,7 @@ working on the feasibility altogether.
 ### 21.September '17 4pm to 5pm
 Skype Presentation &  Feasibility Study
 
-#4th Week
+# 4th Week
 ### 25.September '17 4pm to 5pm
 Tutorial for Vue.js
 
@@ -40,11 +40,22 @@ Tutorial for Vue.js
 Final install vagrant, do more tutorials for vue.js and bootstrap
 Skype Meeting
 
-#5th Week
+# 5th Week
 ### 01.Oktober '17 4pm to 8pm
 talking about the DB structure, edit ZenHub with Milestone 1, hard-coding HTML pages for the beginning
 
-### 03.Oktober '17 12 am to 5pm
+### 03.Oktober '17 12am to 5pm
 continue coding the html page with bootstrap.
 
-## Total: 28 Hours 50 Minutes
+# 6th Week
+### 11.Oktober '17 11am to 1pm
+Discuss following steps before the meeting with Mr. Kleiner, try to fix some little issues
+
+### 13. Oktober '17 9am to 10am
+Start discussing next steps.
+
+#7th Week
+### 17. Oktober '17 6pm to 7.30pm
+skype meeting, split up tasks
+
+## Total: 33 Hours 20 Minutes
