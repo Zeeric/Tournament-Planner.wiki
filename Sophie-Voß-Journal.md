@@ -56,6 +56,6 @@ Start discussing next steps.
 
 #7th Week
 ### 17. Oktober '17 6pm to 7.30pm
-skype meeting, split up tasks
+skype meeting, split up tasks, discuss a onepage application
 
 ## Total: 33 Hours 20 Minutes
