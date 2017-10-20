@@ -56,6 +56,9 @@ Start discussing next steps.
 
 #7th Week
 ### 17. Oktober '17 6pm to 7.30pm
-skype meeting, split up tasks, discuss a onepage application
+skype meeting, split up tasks, discuss a one-page application
 
-## Total: 33 Hours 20 Minutes
+### 20. Oktober '17 9am to 12am
+programm vue.js templates
+
+## Total: 36 Hours 20 Minutes
