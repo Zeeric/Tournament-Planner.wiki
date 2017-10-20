@@ -54,7 +54,7 @@ Discuss following steps before the meeting with Mr. Kleiner, try to fix some lit
 ### 13. Oktober '17 9am to 10am
 Start discussing next steps.
 
-#7th Week
+# 7th Week
 ### 17. Oktober '17 6pm to 7.30pm
 skype meeting, split up tasks, discuss a one-page application
 
