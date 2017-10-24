@@ -61,4 +61,8 @@ skype meeting, split up tasks, discuss a one-page application
 ### 20. Oktober '17 9am to 12am
 programm vue.js templates
 
-## Total: 36 Hours 20 Minutes
+# 8th Week
+### 24. Oktober '17 10am to 12am
+transfer html to vue templates
+
+## Total: 38 Hours 20 Minutes
