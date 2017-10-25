@@ -65,4 +65,7 @@ programm vue.js templates
 ### 24. Oktober '17 10am to 12am
 transfer html to vue templates
 
-## Total: 38 Hours 20 Minutes
+### 25. Oktober '17 10am to 1pm
+working with vue templates and routers 
+
+## Total: 41 Hours 20 Minutes
