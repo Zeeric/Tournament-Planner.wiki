@@ -59,5 +59,10 @@ Discuss current progress with team and hold sprint1 skype presentation.<br>
 <b>13. Oct. 2017 (2 hours):</b> <br>
 Write up parts of the sprint 1 report.<br>
 
+<h1>week 9</h1>
+
+<b>28. Oct. 2017 (4 hours):</b> <br>
+Research on how to set up a RESTful API with Laravel routes.<br>
+
 <br>
-<h3>Total: 39 hours </h3>
+<h3>Total: 43 hours </h3>
