@@ -64,5 +64,8 @@ Write up parts of the sprint 1 report.<br>
 <b>28. Oct. 2017 (4 hours):</b> <br>
 Research on how to set up a RESTful API with Laravel routes.<br>
 
+<b>29. Oct. 2017 (4.5 hours):</b> <br>
+Continue research on routes, set up basic controller classes, plan out RESTful API.<br>
+
 <br>
-<h3>Total: 43 hours </h3>
+<h3>Total: 47.5 hours </h3>
