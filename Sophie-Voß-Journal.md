@@ -68,4 +68,8 @@ transfer html to vue templates
 ### 25. Oktober '17 10am to 1pm
 working with vue templates and routers 
 
-## Total: 41 Hours 20 Minutes
+# 9th Week
+### 1. November '17 1pm to 4pm
+start writing the sprint report. try to run the app, but have problems with `yarn run dev`
+
+## Total: 44 Hours 20 Minutes
