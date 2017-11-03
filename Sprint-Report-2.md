@@ -11,7 +11,7 @@ After comprehending the concept, we had to consider which specific calls and par
 In this sprint, we break down the structure of the Web app into a One-Page Application. We convert the HTML files into templates and work with a router class and a navigation bar. Maybe we should have decided first if we need a One-page, but it wasn't that difficult to convert the HTML files into templates.
 
 ## Problems Encountered
-The biggest problem so far is our communication. The time difference and full calendar is sometimes not that easy to have all at the same time on slack or skype.
+The biggest problem so far is our communication. It is not that easy to find time where we all are on slack or skype, because of our full calendar or time difference.
 
 ## Projected Progress
 For the next sprint we are planning to implement calls to the REST API from the front-end and add more complex operations e.g. tournament-tree generation in the back end.
