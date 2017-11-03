@@ -67,9 +67,13 @@ Research on how to set up a RESTful API with Laravel routes.<br>
 <b>29. Oct. 2017 (4.5 hours):</b> <br>
 Continue research on routes, set up basic controller classes, plan out RESTful API.<br>
 
+<h1>week 10</h1>
+
 <b>30. Oct. 2017 (4 hours):</b> <br>
 Continue to plan out the RESTful API, implement basic 'GET'-calls. Add API documentation to github wiki.<br>
 
+<b>3. Nov. 2017 (1 hours):</b> <br>
+Add parts to the sprint 2 report.
 
 <br>
-<h3>Total: 51.5 hours </h3>
+<h3>Total: 52.5 hours </h3>
