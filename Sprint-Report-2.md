@@ -18,5 +18,6 @@ For the next sprint we are planning to implement calls to the REST API from the 
 
 ## Update of burn down chart
 We try to use the burndown chart from Zenhub, but it didn't work.
+![burndown chart](https://abload.de/img/bildschirmfoto2017-11dpjej.png)
 
 (Prepared by: Lukas Seltmann, Joey Gravlin, Sophie Voß)
