@@ -17,6 +17,6 @@ The biggest problem so far is our communication. It is not that easy to find tim
 For the next sprint we are planning to implement calls to the REST API from the front-end and add more complex operations e.g. tournament-tree generation in the back end.
 
 ## Update of burn down chart
-//TODO
+We try to use the burndown chart from Zenhub, but it didn't work.
 
 (Prepared by: Lukas Seltmann, Joey Gravlin, Sophie Voß)
