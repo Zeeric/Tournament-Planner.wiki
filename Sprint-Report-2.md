@@ -1,14 +1,11 @@
-## Intended Progress 
-The goal of our team is to develop a Tournament-Planner Web-App that features responsive design, allowing (single-elimination) tournaments to be set up with ease. 
-This report depicts the progress after the second sprint and outlines encountered problems as well as our plans for sprint 3. //TODO rewrite
+## Intended Progress
+### Front-/Back end communication
+Since we decided on making our site a single-page-application, we chose to implement a REST API of our own design on the server side, that then could be be accessed via AJAX calls from client side.
 
-## Reflection
-
-### Backend/Database
-//TODO
-
+## Progress Reflection
 ### Front- /Backend communication
-//TODO
+In order to set up the REST API, at first more research regarding laravel routes needed to be done.
+After comprehending the concept, we had to consider which specific calls and parameters would make sense for our application and how they would be processed in the back-end. For this sprint, all calls for retrieving data from the database were implemented, but are not yet used in the front end.
 
 ### UI Design
 In this sprint, we break down the structure of the Web app into a One-Page Application. We convert the HTML files into templates and work with a router class and a navigation bar. Maybe we should have decided first if we need a One-page, but it wasn't that difficult to convert the HTML files into templates.
@@ -19,10 +16,9 @@ Comment on any significant problems with technical progress or group management.
 //TODO
 
 ## Projected Progress
-What changes to the backlog or team assignments need to be made (if any) to for the next sprint? 
-//TODO
+For the next sprint we are planning to implement calls to the REST API from the front-end and add more complex operations e.g. tournament-tree generation in the back end.
 
 ## Update of burn down chart
 //TODO
 
-(Prepared by: Lukas Seltman, Joey Gravlin, Sophie Voß)
+(Prepared by: Lukas Seltmann, Joey Gravlin, Sophie Voß)
