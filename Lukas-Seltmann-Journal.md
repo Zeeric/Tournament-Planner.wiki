@@ -75,5 +75,10 @@ Continue to plan out the RESTful API, implement basic 'GET'-calls. Add API docum
 <b>3. Nov. 2017 (1 hours):</b> <br>
 Add parts to the sprint 2 report.
 
+<h1>week 12</h1>
+
+<b>15. Nov. 2017 (6 hours):</b> <br>
+Implement/debug more REST calls, define most of the persistence layer constraints.
+
 <br>
-<h3>Total: 52.5 hours </h3>
+<h3>Total: 58.5 hours </h3>
