@@ -1,7 +1,7 @@
 ## In order to access the database via REST, the following calls can be used:
 
 ### For all tables
-* GET : /{table}/{id} -> e.g. /user/1 (returns row with matching id)
+* GET : /{TABLE}/{ID} -> e.g. /user/1 (returns row with matching id)
  * tables available: user, team, tournament, bracket, guest
 
 ### User specific
@@ -21,4 +21,59 @@
 * CSRF protection is enabled for all calls, see: [Laravel CSRF Protection](https://laravel.com/docs/5.5/csrf)
 
 
-to be continued...
+
+## Upcoming/planned REST functionality + persistence layer constraints:
+(in production, these can only be called from a signed-in user)
+
+### PUT
+-add user to tournament (PUT : tournament/{TOURNAMENT_ID}/adduser/{USER_ID})
+    -only the tournament creator can add users (TODO)
+
+-add user to team (PUT : team/{TEAM_ID}/adduser/{USER_ID})
+    -user has joined the tournament first
+    -maximum team size is not reached(TODO)
+    -only team creator can add users(TODO)
+
+-add guest to team (team/{TEAM_ID}/addguest/{GUEST_NAME})(TODO)
+    -maximum team size is not reached
+    -every (signed in) team member can add guests
+    
+
+### POST
+-create a tournament (POST : tournament/create)
+    -no constraints(?)
+
+-create a team (POST : team/create)
+    -user(creator) needs to be in tournament
+
+
+### DELETE
+-remove user from tournament(TODO)
+    -only the tournament creator can remove users
+
+-remove user from team(TODO)
+    -only the team creator can remove guests
+
+-remove guest from team(TODO)
+    -anyone can remove guests
+
+-delete tournament
+    -only the tournament creator can delete a tournament
+    -(all info will be lost!)
+
+-delete team
+    -only the tournament creator/creator of the team can delete a team
+
+
+-leave tournament
+    -if creator leaves -> delete tournament
+
+-leave team
+    -if creator leaves -> delete team
+
+
+
+### advanced
+
+-generate bracket tree(TODO)
+    -only possible if specified "number_of_teams" is reached
