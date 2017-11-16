@@ -81,7 +81,7 @@ Add parts to the sprint 2 report.
 Implement/debug more REST calls, define most of the persistence layer constraints.
 
 <b>16. Nov. 2017 (0.5 hours):</b> <br>
-Add planned REST functionality and presistence layer constraints to wiki page. 
+Add planned REST functionality and persistence layer constraints to wiki page. 
 
 <br>
 <h3>Total: 59 hours </h3>
