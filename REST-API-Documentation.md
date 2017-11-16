@@ -27,7 +27,7 @@
 
 ### PUT
 * add user to tournament (PUT : tournament/{TOURNAMENT_ID}/adduser/{USER_ID})
-    -only the tournament creator can add users (TODO)
+    * only the tournament creator can add users (TODO)
 
 * add user to team (PUT : team/{TEAM_ID}/adduser/{USER_ID})
     -user has joined the tournament first
