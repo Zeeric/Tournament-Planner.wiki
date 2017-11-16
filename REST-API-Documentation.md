@@ -26,54 +26,54 @@
 (in production, these can only be called from a signed-in user)
 
 ### PUT
--add user to tournament (PUT : tournament/{TOURNAMENT_ID}/adduser/{USER_ID})
+*add user to tournament (PUT : tournament/{TOURNAMENT_ID}/adduser/{USER_ID})
     -only the tournament creator can add users (TODO)
 
--add user to team (PUT : team/{TEAM_ID}/adduser/{USER_ID})
+*add user to team (PUT : team/{TEAM_ID}/adduser/{USER_ID})
     -user has joined the tournament first
     -maximum team size is not reached(TODO)
     -only team creator can add users(TODO)
 
--add guest to team (team/{TEAM_ID}/addguest/{GUEST_NAME})(TODO)
+*add guest to team (team/{TEAM_ID}/addguest/{GUEST_NAME})(TODO)
     -maximum team size is not reached
     -every (signed in) team member can add guests
     
 
 ### POST
--create a tournament (POST : tournament/create)
+*create a tournament (POST : tournament/create)
     -no constraints(?)
 
--create a team (POST : team/create)
+*create a team (POST : team/create)
     -user(creator) needs to be in tournament
 
 
 ### DELETE
--remove user from tournament(TODO)
+*remove user from tournament(TODO)
     -only the tournament creator can remove users
 
--remove user from team(TODO)
+*remove user from team(TODO)
     -only the team creator can remove guests
 
--remove guest from team(TODO)
+*remove guest from team(TODO)
     -anyone can remove guests
 
--delete tournament
+*delete tournament
     -only the tournament creator can delete a tournament
     -(all info will be lost!)
 
--delete team
+*delete team
     -only the tournament creator/creator of the team can delete a team
 
 
--leave tournament
+*leave tournament
     -if creator leaves -> delete tournament
 
--leave team
+*leave team
     -if creator leaves -> delete team
 
 
 
 ### advanced
 
--generate bracket tree(TODO)
+*generate bracket tree(TODO)
     -only possible if specified "number_of_teams" is reached
