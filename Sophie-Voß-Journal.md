@@ -72,4 +72,11 @@ working with vue templates and routers
 ### 1. November '17 1pm to 4pm
 start writing the sprint report. try to run the app, but have problems with `yarn run dev`
 
-## Total: 44 Hours 20 Minutes
+# 10th Week (USA)
+### 8. November '17 10am to 11am 
+talking about the next steps we need to do. Like Problems or things which we didn't talk about yet.
+
+### 9.November '17 4pm to 7pm
+talking about the backend and frontend communication (REST) and how to structure the Frontend new, like a One-Page.
+
+## Total: 48 Hours 20 Minutes
