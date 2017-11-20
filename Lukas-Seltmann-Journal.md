@@ -83,5 +83,9 @@ Implement/debug more REST calls, define most of the persistence layer constraint
 <b>16. Nov. 2017 (0.5 hours):</b> <br>
 Add planned REST functionality and persistence layer constraints to wiki page. 
 
+<h1>week 13</h1>
+<b>20. Nov. 2017 (3 hours):</b> <br>
+Setup 'Postman' to allow for easier debugging of REST calls, rework wiki page to reflect parameters for added calls, debug and push local changes.
+
 <br>
-<h3>Total: 59 hours </h3>
+<h3>Total: 62 hours </h3>
