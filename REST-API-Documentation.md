@@ -41,14 +41,14 @@
 
 ### POST
 * create a tournament (POST : tournament/create) 
- * parameters: 
-  * name
-  * description 
-  * public (0=false, 1=true)
-  * size (important for tree generation, should be 2^n)
-  * teamsize (allowed users per team)
- * returns JSON object of created tournament on success
- * creator will be added to tournament after creation(TODO)
+    * parameters: 
+        * name
+        * description 
+        * public (0=false, 1=true)
+        * size (important for tree generation, should be 2^n)
+        * teamsize (allowed users per team)
+    * returns JSON object of created tournament on success
+    * creator will be added to tournament after creation(TODO)
 
 * create a team (POST : team/create)
  * parameters: 
