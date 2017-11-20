@@ -51,12 +51,12 @@
     * creator will be added to tournament after creation(TODO)
 
 * create a team (POST : team/create)
- * parameters: 
-  * name
-  * tournamentid (id of the tournament for this team)
- * returns JSON object of created team on success
- * user(creator) needs to be in tournament(TODO)
- * creator will be added to team after creation(TODO)
+    * parameters: 
+        * name
+        * tournamentid (id of the tournament for this team)
+    * returns JSON object of created team on success
+    * user(creator) needs to be in tournament(TODO)
+    * creator will be added to team after creation(TODO)
 
 
 ### DELETE
