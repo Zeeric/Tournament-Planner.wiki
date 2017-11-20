@@ -22,7 +22,7 @@
 
 
 
-## Upcoming/planned REST functionality + persistence layer constraints:
+## Advanced REST functionality + persistence layer constraints:
 (in production, these can only be called from a signed-in user)
 
 ### PUT
@@ -40,11 +40,23 @@
     
 
 ### POST
-* create a tournament (POST : tournament/create)
-    * no constraints(?)
+* create a tournament (POST : tournament/create) 
+ * parameters: 
+  * name
+  * description 
+  * public (0=false, 1=true)
+  * size (important for tree generation, should be 2^n)
+  * teamsize (allowed users per team)
+ * returns JSON object of created tournament on success
+ * creator will be added to tournament after creation(TODO)
 
 * create a team (POST : team/create)
-    * user(creator) needs to be in tournament
+ * parameters: 
+  * name
+  * tournamentid (id of the tournament for this team)
+ * returns JSON object of created team on success
+ * user(creator) needs to be in tournament(TODO)
+ * creator will be added to team after creation(TODO)
 
 
 ### DELETE
@@ -73,7 +85,7 @@
 
 
 
-### advanced
+### other
 
 * generate bracket tree(TODO)
     * only possible if specified "number_of_teams" is reached
