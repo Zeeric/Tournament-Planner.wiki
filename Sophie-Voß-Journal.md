@@ -76,7 +76,15 @@ start writing the sprint report. try to run the app, but have problems with `yar
 ### 8. November '17 10am to 11am 
 talking about the next steps we need to do. Like Problems or things which we didn't talk about yet.
 
-### 9.November '17 4pm to 7pm
+### 9. November '17 4pm to 7pm
 talking about the backend and frontend communication (REST) and how to structure the Frontend new, like a One-Page.
 
-## Total: 48 Hours 20 Minutes
+#11th Week
+### 17. November '17 9am to 11am
+Sprint report and other little tasks.
+
+#12th Week
+### 23. November '17 9pm to 10pm
+Research for bootstrap
+
+## Total: 51 Hours 20 Minutes
