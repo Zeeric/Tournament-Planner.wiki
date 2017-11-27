@@ -87,5 +87,9 @@ Add planned REST functionality and persistence layer constraints to wiki page.
 <b>20. Nov. 2017 (3 hours):</b> <br>
 Setup 'Postman' to allow for easier debugging of REST calls, rework wiki page to reflect parameters for added calls, debug and push local changes.
 
+<h1>week 14</h1>
+<b>27. Nov. 2017 (4 hours):</b> <br>
+plan out and start to implement algorithms for initializing a bracket-tree for tournaments with any amount of teams.
+
 <br>
-<h3>Total: 62 hours </h3>
+<h3>Total: 66 hours </h3>
