@@ -89,7 +89,10 @@ Setup 'Postman' to allow for easier debugging of REST calls, rework wiki page to
 
 <h1>week 14</h1>
 <b>27. Nov. 2017 (4 hours):</b> <br>
-plan out and start to implement algorithms for initializing a bracket-tree for tournaments with any amount of teams.
+Plan out and start to implement algorithms for initializing a bracket-tree for tournaments with any amount of teams.
+
+<b>27. Nov. 2017 (1.5 hour):</b> <br>
+Continue to implement and debug tournament tree initialization.
 
 <br>
-<h3>Total: 66 hours </h3>
+<h3>Total: 67.5 hours </h3>
