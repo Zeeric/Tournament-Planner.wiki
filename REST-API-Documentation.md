@@ -88,4 +88,4 @@
 ### other
 
 * generate bracket tree (POST : tournament/{TOURNAMENT_ID}/start)
-    * initializes the bracket tree based on number of teams available
+    * initializes the bracket tree with size based on number of teams available
