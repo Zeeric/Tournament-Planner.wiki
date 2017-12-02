@@ -34,7 +34,7 @@
     * maximum team size is not reached(TODO)
     * only team creator can add users(TODO)
 
-* add guest to team (team/{TEAM_ID}/addguest/{GUEST_NAME})(TODO)
+* add guest to team (PUT : team/{TEAM_ID}/addguest/{GUEST_NAME})
     * maximum team size is not reached
     * every (signed in) team member can add guests
     
@@ -69,11 +69,11 @@
 * remove guest from team(TODO)
     * anyone can remove guests
 
-* delete tournament
+* delete tournament(TODO)
     * only the tournament creator can delete a tournament
     * (all info will be lost!)
 
-* delete team
+* delete team(TODO)
     * only the tournament creator/creator of the team can delete a team
 
 
@@ -87,5 +87,5 @@
 
 ### other
 
-* generate bracket tree(TODO)
-    * only possible if specified "number_of_teams" is reached
+* generate bracket tree (POST : tournament/{TOURNAMENT_ID}/start)
+    * initializes the bracket tree based on number of teams available
