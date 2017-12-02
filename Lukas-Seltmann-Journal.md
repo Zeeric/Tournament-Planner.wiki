@@ -94,5 +94,9 @@ Plan out and start to implement algorithms for initializing a bracket-tree for t
 <b>27. Nov. 2017 (1.5 hour):</b> <br>
 Continue to implement and debug tournament tree initialization.
 
+
+<b>2. Dec. 2017 (3 hour):</b> <br>
+Implement and debug further REST api functionality.
+
 <br>
-<h3>Total: 67.5 hours </h3>
+<h3>Total: 70.5 hours </h3>
