@@ -1,7 +1,7 @@
 ## In order to access the database via REST, the following calls can be used:
 
 ### For all tables
-* GET : /{TABLE}/{ID} -> e.g. /user/1 (returns row with matching id)
+* GET : /{TABLENAME}/{ID} -> e.g. /user/1 (returns row with matching id)
  * tables available: user, team, tournament, bracket, guest
 
 ### User specific
@@ -26,15 +26,15 @@
 (in production, these can only be called from a signed-in user)
 
 ### PUT
-* add user to tournament (PUT : tournament/{TOURNAMENT_ID}/adduser/{USER_ID})
+* add user to tournament (PUT : tournament/{tournament_id}/adduser/{user_id})
     * only the tournament creator can add users (TODO)
 
-* add user to team (PUT : team/{TEAM_ID}/adduser/{USER_ID})
+* add user to team (PUT : team/{team_id}/adduser/{user_id})
     * user has joined the tournament first
     * maximum team size is not reached(TODO)
     * only team creator can add users(TODO)
 
-* add guest to team (PUT : team/{TEAM_ID}/addguest/{GUEST_NAME})
+* add guest to team (PUT : team/{team_id}/addguest/{guest_name})
     * maximum team size is not reached
     * every (signed in) team member can add guests
     
@@ -58,29 +58,18 @@
     * user(creator) needs to be in tournament(TODO)
     * creator will be added to team after creation(TODO)
 
-* generate bracket tree (POST : tournament/{TOURNAMENT_ID}/start)
+* generate bracket tree (POST : tournament/{tournament_id}/start)
     * initializes the bracket tree with size based on number of teams available
 
 ### DELETE
-* remove user from tournament(TODO)
-    * only the tournament creator can remove users
+* remove user from team(DELETE : team/{team_id}/remove/{user_id})
 
-* remove user from team(TODO)
-    * only the team creator can remove guests
+* remove user from tournament(DELETE : tournament/{tournament_id}/remove/{user_id})
+    * user will be subsequently removed from any team of that tournament
 
-* remove guest from team(TODO)
-    * anyone can remove guests
+* remove guest from team(DELETE : guest/{guest_id})
 
-* delete tournament(TODO)
-    * only the tournament creator can delete a tournament
-    * (all info will be lost!)
+* delete tournament(DELETE : tournament/{tournament_id})
+    * only the tournament creator can delete a tournament(TODO)
 
-* delete team(TODO)
-    * only the tournament creator/creator of the team can delete a team
-
-
-* leave tournament
-    * if creator leaves -> delete tournament
-
-* leave team
-    * if creator leaves -> delete team
+* delete team(DELETE : team/{team_id})
