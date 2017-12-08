@@ -103,4 +103,4 @@ Implement and debug further REST api functionality.
 Fix bugs, implement and debug further REST api functionality, update REST-api wiki page. 
 
 <br>
-<h3>Total: 70.5 hours </h3>
+<h3>Total: 74.5 hours </h3>
