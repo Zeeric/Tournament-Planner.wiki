@@ -98,5 +98,9 @@ Continue to implement and debug tournament tree initialization.
 <b>2. Dec. 2017 (3 hour):</b> <br>
 Implement and debug further REST api functionality.
 
+<h1>week 15</h1>
+<b>8. Dec. 2017 (4 hour):</b> <br>
+Fix bugs, implement and debug further REST api functionality, update REST-api wiki page. 
+
 <br>
 <h3>Total: 70.5 hours </h3>
