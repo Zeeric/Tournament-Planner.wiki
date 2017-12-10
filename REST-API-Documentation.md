@@ -22,20 +22,18 @@
 
 
 
-## Advanced REST functionality + persistence layer constraints:
+## Advanced REST functionality + constraints:
 (in production, these can only be called from a signed-in user)
 
 ### PUT
 * add user to tournament (PUT : tournament/{tournament_id}/adduser/{user_id})
-    * only the tournament creator can add users (TODO)
 
 * add user to team (PUT : team/{team_id}/adduser/{user_id})
-    * user has joined the tournament first
-    * maximum team size is not reached(TODO)
-    * only team creator can add users(TODO)
+    * user has to join the tournament first
+    * no maximum team size
+    * everyone can add users
 
 * add guest to team (PUT : team/{team_id}/addguest/{guest_name})
-    * maximum team size is not reached
     * every (signed in) team member can add guests
     
 
@@ -60,6 +58,11 @@
 
 * generate bracket tree (POST : tournament/{tournament_id}/start)
     * initializes the bracket tree with size based on number of teams available
+
+* pick a winner(POST : win/{bracket_id})
+    * injects team_id of given bracket into parent bracket
+
+* update score of bracket (bracket/{bracket_id}/score/{score})
 
 ### DELETE
 * remove user from team(DELETE : team/{team_id}/remove/{user_id})
