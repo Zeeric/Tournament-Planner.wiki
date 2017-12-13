@@ -87,4 +87,17 @@ Sprint report and other little tasks.
 ### 23. November '17 9pm to 10pm
 Research for bootstrap
 
-## Total: 51 Hours 20 Minutes
+#13th Week
+### 9. Dezember '17 9am to 1pm
+Start to rewrite the css.
+
+### 10. Dezember '17 10am to 3pm
+compleete the css which is used on the page.
+
+### 11. Dezember '17 7pm to 2am
+programm a static html page with similar css for the presentation.
+
+## 12. Dezember '17 10 am to 2pm
+finish the static page and the presentation.
+
+## Total: 71 Hours 20 Minutes
