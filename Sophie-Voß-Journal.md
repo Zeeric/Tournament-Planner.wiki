@@ -83,7 +83,7 @@ talking about the backend and frontend communication (REST) and how to structure
 ### 17. November '17 9am to 11am
 Sprint report and other little tasks.
 
-#12th Week
+# 12th Week
 ### 23. November '17 9pm to 10pm
 Research for bootstrap
 
