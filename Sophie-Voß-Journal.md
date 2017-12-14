@@ -79,7 +79,7 @@ talking about the next steps we need to do. Like Problems or things which we did
 ### 9. November '17 4pm to 7pm
 talking about the backend and frontend communication (REST) and how to structure the Frontend new, like a One-Page.
 
-#11th Week
+# 11th Week
 ### 17. November '17 9am to 11am
 Sprint report and other little tasks.
 
@@ -87,7 +87,7 @@ Sprint report and other little tasks.
 ### 23. November '17 9pm to 10pm
 Research for bootstrap
 
-#13th Week
+# 13th Week
 ### 9. Dezember '17 9am to 1pm
 Start to rewrite the css.
 
