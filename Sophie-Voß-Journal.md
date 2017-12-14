@@ -97,7 +97,7 @@ compleete the css which is used on the page.
 ### 11. Dezember '17 7pm to 2am
 programm a static html page with similar css for the presentation.
 
-## 12. Dezember '17 10 am to 2pm
+### 12. Dezember '17 10 am to 2pm
 finish the static page and the presentation.
 
 ## Total: 71 Hours 20 Minutes
