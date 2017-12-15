@@ -43,8 +43,8 @@ The simple web page includes that the user could easily use this page without mu
 
 ![Form Input](https://abload.de/img/forminput3cry6.png) ![Form input hover](https://abload.de/img/forminput_hoverhxr2o.png)
 
-
 Link: https://youtu.be/vUO0hg88fM0
+This video shows how the web application could have looked like.
 
 ## Back-End:
 The Back-End of our application is completely written in PHP using the Laravel framework, which features database management (MySQL), an active-record implementation (EloquentORM), the possibility to set up routes for a REST API and more.
