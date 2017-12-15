@@ -19,19 +19,19 @@ The working front-end is HTML with CSS. Because of problems in the Team, there i
 The grid system is based on the Bootstrap grid system. Divided into 12 columns where you can lay on the div Objects. So you easily classify your tables and form inputs. 
 All the rows are within these 12 columns so the structure looks like this:
 
-<div class=”row”>
-	<div class=”col-*-3>
+`<div class=”row”>`
+	`<div class=”col-*-3>`
 		...
-	</div>
-	<div class=”col-*-5>
-		…
-	<div class=”col-*-2>
+	`</div>`
+	`<div class=”col-*-5>`
+	        ...
+	`<div class=”col-*-2>`
 		...
-	</div>
-<div class=”col-*-2>
+	`</div>`
+`<div class=”col-*-2>`
 		...
-	</div>
-</div>
+	`</div>`
+`</div>`
 
 
 For the UI we wanted a fresh modern design but also very simple. Today the web pages are very often in a flat design with fade effects. So we used the simple black and white and combined it with a color that you could recognize easily. It’s aquamarine because these three colors implement a clear functionality and with not using normal blue, it fits the actual modern web pages. 
@@ -41,8 +41,7 @@ For the UI we wanted a fresh modern design but also very simple. Today the web p
 
 The simple web page includes that the user could easily use this page without much explaining. Having implement hover effects, does the user tell where a button or an input object is. With the navigator, it is easy to get wherever the user wants and have an overview. Maintaining the clearness, there are only a few interlaced pages.
 
-![Form Input](https://abload.de/img/forminput3cry6.png)
-![Form input hover](https://abload.de/img/forminput_hoverhxr2o.png)
+![Form Input](https://abload.de/img/forminput3cry6.png) ![Form input hover](https://abload.de/img/forminput_hoverhxr2o.png)
 
 
 Link: https://youtu.be/vUO0hg88fM0
