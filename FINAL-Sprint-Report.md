@@ -84,36 +84,35 @@ As of now, no checks regarding who called the API are made. This would require a
 
 # Software​ ​ Engineering​ ​ Code​ ​ of​ ​ Ethics​ ​ and​ ​ Professional​ ​ Practice​  
 **1.01. _Accept full responsibility for their own work._**  
-Through individual journals for each team member, GitHub’s commit history and limited usage of the ZenHub extension, full responsibility of completed tasks could be acknowledged.  
+GitHub's commit history and the usage of the ZenHub extension helped ensuring responsibility of our team members. However, due to some infrequently updated journals it was difficult to tell when someone actually started to work on a task.  
 
 **2.01. _Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education._**  
-When setting up the development environment with Laravel Homestead, important information about possible errors had to be exchanged. Tasks were designed to fit the individual areas of competence and could be solved combining existing knowledge and further research.  
+When setting up the development environment with Laravel Homestead, important information about possible errors had to be exchanged. The tasks themselves were designed to fit the individual areas of competence as good as possible before being assigned to anyone and could mostly be solved by combining existing knowledge and further research.  
 
 **2.06. _Identify, document, collect evidence and report to the client or the employer promptly if, in their opinion, a project is likely to fail, to prove too expensive, to violate intellectual property law, or otherwise to be problematic_**  
-Our good ambitions, in the beginning, overshadowed the increasing unreliability of some team members, leading to failure of the project.  
+Our good ambitions in the beginning overshadowed the increasing unreliability of some team members, leading to failure of the project. In hindsight, we should have been more strict when it comes to following through on assigned tasks.  
 
 **3.05. _Ensure an appropriate method is used for any project on which they work or propose to work._**  
-The scrum approach suggested frequent meetings, which were difficult to manage because of the difference in time zones. Keeping our journals up to date gave us an overview of time invested by individual team members.  
+The scrum approach suggested frequent meetings, which were only really hold at the early stage of the project and were a bit challenging to manage because of the difference in time zones. Keeping our journals up to date was important to give us an overview of time invested by individual team members, but not everyone did it frequently enough.  
 
 **4.03. _Maintain professional objectivity with respect to any software or related documents they are asked to evaluate._**  
-Personal preference was not important when determining which technologies and software to use. Professional objectivity was kept even when unexpected problems and difficulties arose.  
+Professional objectivity was kept even when unexpected problems and difficulties arose and personal preference only played a minor role when determining which technologies and software to use.  
 
 **7.05. _Give a fair hearing to the opinions, concerns, or complaints of a colleague._**  
-Concerns and opinions regarding technical details, in the beginning, could always be discussed in team meetings or answered with delay, but complaints about the reliability of team members were not taken seriously enough. 
+Concerns and opinions regarding technical details, especially in the beginning, could always be discussed in team meetings or answered with delay, but complaints about the reliability of team members were not taken seriously enough. 
 
 **8.02. _Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time._**  
-Given the fast-paced sprints and the amount of time spend on resolving merging issues, we were required to train and optimize the given abilities.  
+Given the fast-paced sprints and the amount of time spend on resolving merging issues, we were challenged to train and optimize the given abilities in the second half of the project.  
 
 **8.03. _Improve their ability to produce accurate, informative, and well-written documentation._**  
-Especially when developing the custom REST API and designing the database schema, the ability to document/visualize the formation in the process was trained and improved.  
+The ability to document and visualize the formation of the application in the process was important for having an overview and basis for discussion. It was kept in mind when developing the REST API, planing the database schema and also when designing the UI.
 
 # Teamwork Reflection
 At the start of the project, we hold extensive skype meetings to discuss and settle on relevant technologies for our application. This took us some time since experience and expectations varied among team members. After coming to terms, we started working separately up until a point where we had to come back together to discuss the progress, problems encountered and potential questions. Time difference made it difficult to keep up regular meetings but did not get in the way too much.  
 In the middle of the project, Eric left us with no further information on what he had done so far, leaving us with more work to split up between the remaining members of the team.  
 At this point, we started to have difficulties determining and assigning tasks, especially due to having many tasks depending on each other and being fewer people in the team.  
-It was essential to have everyone doing their job and to show reliability, but Joseph seemed less invested in the project, making it hard to communicate and discuss progress and problems in our team. Having good faith, we put trust in him with smaller, but important tasks, which he assured us he could do. In the last week, our project was strongly depending on his cooperation, but his unreliability led to failure of the project.  
+It was essential to have everyone doing their job and to show reliability, but Joseph seemed less invested in the project, making it hard to communicate and discuss progress and problems in our team. Having good faith, we put trust in him with smaller, but important tasks, which he assured us he could do. In the last week, our project was strongly depending on his cooperation, but unreliability and bad communication led to failure of the project.  
 
 # Conclusions
-In the end, it is a project where we could learn a lot from it. It’s hard work to manage a team which is across two continents and has no coordinator who has the overview of every step you make. You have to handle different types of people in a short time, which you don’t know before, and to be well tempered is sometimes not the best way to reach the goal.  
-If everybody would have stayed at the project and do their tasks reliable, it would have been easy to reach the goal and have a good working and looking web application.
-We really feel sorry for not having a running system and failed so much. 
+In the end, there is a lot we could take from this failed attempt. It is hard to keep track of a project while working in and managing a team that is split up across two continents and has no coordinator/leader in itself. Achieving results in a justifiable time is challenging, when coming together as people with different backgrounds and varying knowledge.  
+Reliability, responsibility, as well as good communication turn out to be the key factors and most important soft skills for the success of a project at this scale. If everyone had focused more on these it would have been easier to reach the goal of having a good looking, fully functional product at the end.
