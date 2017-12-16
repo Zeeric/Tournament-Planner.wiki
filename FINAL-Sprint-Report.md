@@ -5,62 +5,62 @@ If you have reached them, you have to organize how and when do the teams line up
 This web application is a tournament planner, helps you managing the teams and registrations. You can create as many tournaments as you like and manage them from wherever you are. There are just a few clicks and not almost that much work, as you do it by yourself.
 
 # Introduction
-(The following is a description of how the final product was supposed to serve and function. Due to unforeseen complications in our team, results are limited to functioning parts.)
-Tournament planner is for everyone who wants to host a Tournament and automatically have all matches set up with one click. You only have to fill out the date, time, team size, number of teams and specify the users who can edit the tournament. 
-While the tournament is running, all the scores can be filled into the table of matches and the next round of matches is automatically set up.
-A responsive UI allows for an optimal viewing pleasure on both desktop computer and mobile devices. Keeping track of a running tournament is possible by updating relevant parts of the site in real time utilizing a custom-designed REST API. 
+(The following is a description of how the final product was supposed to serve and function. Due to unforeseen complications in our team, results are limited to functioning parts.)  
+Tournament planner is for everyone who wants to host a Tournament and automatically have all matches set up with one click. You only have to fill out the date, time, team size, number of teams and specify the users who can edit the tournament.  
+While the tournament is running, all the scores can be filled into the table of matches and the next round of matches is automatically set up.  
+A responsive UI allows for an optimal viewing pleasure on both desktop computer and mobile devices. Keeping track of a running tournament is possible by updating relevant parts of the site in real time utilizing a custom-designed REST API.  
 
 
 # Tournament Planer
-The functioning parts of our web application are divided in front- and back-end.
+The functioning parts of our web application are divided in front- and back-end.  
 
 ## Front-End:
-The working front-end is HTML with CSS. Because of problems in the Team, there is only a hard-coded web page. 
-The grid system is based on the Bootstrap grid system. Divided into 12 columns where you can lay on the div Objects. So you easily classify your tables and form inputs. 
-All the rows are within these 12 columns so the structure looks like this:
+The working front-end is HTML with CSS. Because of problems in the Team, there is only a hard-coded web page.  
+The grid system is based on the Bootstrap grid system. Divided into 12 columns where you can lay on the div Objects. So you easily classify your tables and form inputs.  
+All the rows are within these 12 columns so the structure looks like this:  
 
-`<div class=”row”>`
-	`<div class=”col-*-3>`
-		...
-	`</div>`
-	`<div class=”col-*-5>`
-	        ...
-	`<div class=”col-*-2>`
-		...
-	`</div>`
-`<div class=”col-*-2>`
-		...
-	`</div>`
-`</div>`
+`<div class=”row”>`  
+	`<div class=”col-*-3>`  
+		...  
+	`</div>`  
+	`<div class=”col-*-5>`  
+	        ...  
+	`<div class=”col-*-2>`  
+		...  
+	`</div>`  
+`<div class=”col-*-2>`  
+		...  
+	`</div>`  
+`</div>`  
 
 
-For the UI we wanted a fresh modern design but also very simple. Today the web pages are very often in a flat design with fade effects. So we used the simple black and white and combined it with a color that you could recognize easily. It’s aquamarine because these three colors implement a clear functionality and with not using normal blue, it fits the actual modern web pages. 
+For the UI we wanted a fresh modern design but also very simple. Today the web pages are very often in a flat design with fade effects. So we used the simple black and white and combined it with a color that you could recognize easily. It’s aquamarine because these three colors implement a clear functionality and with not using normal blue, it fits the actual modern web pages.  
 
 ![Navigationbar](https://abload.de/img/navbarkhjaw.png)
 ![Navigationbar hover](https://abload.de/img/navbar_hovero6p53.png)
 
-The simple web page includes that the user could easily use this page without much explaining. Having implement hover effects, does the user tell where a button or an input object is. With the navigator, it is easy to get wherever the user wants and have an overview. Maintaining the clearness, there are only a few interlaced pages.
+The simple web page includes that the user could easily use this page without much explaining. Having implement hover effects, does the user tell where a button or an input object is. With the navigator, it is easy to get wherever the user wants and have an overview. Maintaining the clearness, there are only a few interlaced pages.  
 
 ![Form Input](https://abload.de/img/forminput3cry6.png) ![Form input hover](https://abload.de/img/forminput_hoverhxr2o.png)
 
 Link: https://youtu.be/vUO0hg88fM0
-This video shows how the web application could have looked like.
+This video shows how the web application could have looked like.  
 
 ## Back-End:
-The Back-End of our application is completely written in PHP using the Laravel framework, which features database management (MySQL), an active-record implementation (EloquentORM), the possibility to set up routes for a REST API and more.
+The Back-End of our application is completely written in PHP using the Laravel framework, which features database management (MySQL), an active-record implementation (EloquentORM), the possibility to set up routes for a REST API and more.  
 
 ### Database
 ![Databaseschema](https://abload.de/img/databaseschemex7sgy.png)
-The database schema had to undergo various changes until it reached its final form and met our requirements. Since we wanted to make it possible for users to join tournaments first (without having to join teams), the two tables “local teams” and “tournaments” are separated, but there are checks in place that verify that a user has joined the tournament before joining a team. It is possible to add guests to a team whose names will be stored in a separate table. 
-Brackets will be automatically generated on request and contain a “node_id” value, which resembles their position in the bracket tree via implicit numbering. 
+The database schema had to undergo various changes until it reached its final form and met our requirements. Since we wanted to make it possible for users to join tournaments first (without having to join teams), the two tables “local teams” and “tournaments” are separated, but there are checks in place that verify that a user has joined the tournament before joining a team. It is possible to add guests to a team whose names will be stored in a separate table.  
+Brackets will be automatically generated on request and contain a “node_id” value, which resembles their position in the bracket tree via implicit numbering.  
 
-We set up the DB tables using Laravel’s database migration feature, which presents us some kind of version control for tables, columns, and constraints, making changes to existing tables easier to roll back.
+We set up the DB tables using Laravel’s database migration feature, which presents us some kind of version control for tables, columns, and constraints, making changes to existing tables easier to roll back.  
 
-When setting up the active record classes (eloquent models), we discovered that composite primary keys are not supported and had to alter the tables to have one artificial primary key per table.
+When setting up the active record classes (eloquent models), we discovered that composite primary keys are not supported and had to alter the tables to have one artificial primary key per table.  
 
 ### Bracket-Tree generation:
-Every generated bracket tree for single elimination tournaments can be described as a perfect binary tree with every inner node having two children and every leaf node having the same distance to the root node.
-The numbering of the brackets starts at 0 (root node, a placeholder for the winner of the tournament) with the result that the parent node id can be derived from a given node id i via (i-1)/2.
+Every generated bracket tree for single elimination tournaments can be described as a perfect binary tree with every inner node having two children and every leaf node having the same distance to the root node.  
+The numbering of the brackets starts at 0 (root node, a placeholder for the winner of the tournament) with the result that the parent node id can be derived from a given node id i via (i-1)/2.  
 Since the given number of teams at the start of a tournament is not always equal to the number of leaf nodes in a perfect binary tree, a logarithmic change of base can be used to determine how many nodes are required to generate the next bigger tree:  
 
 `i = number of teams available`  
