@@ -105,7 +105,7 @@ Concerns and opinions regarding technical details, especially in the beginning, 
 Given the fast-paced sprints and the amount of time spend on resolving merging issues, we were challenged to train and optimize the given abilities in the second half of the project.  
 
 **8.03. _Improve their ability to produce accurate, informative, and well-written documentation._**  
-The ability to document and visualize the formation of the application in the process was important for having an overview and basis for discussion. It was kept in mind when developing the REST API, planing the database schema and also when designing the UI.
+The ability to document and visualize the formation of the application in the process was important for having an overview and basis for discussion. We actively tried to improve on it when developing the REST API, planing the database schema and also when designing the UI.
 
 # Teamwork Reflection
 At the start of the project, we hold extensive skype meetings to discuss and settle on relevant technologies for our application. This took us some time since experience and expectations varied among team members. After coming to terms, we started working separately up until a point where we had to come back together to discuss the progress, problems encountered and potential questions. Time difference made it difficult to keep up regular meetings but did not get in the way too much.  
