@@ -53,9 +53,7 @@ The Back-End of our application is completely written in PHP using the Laravel f
 ![Databaseschema](https://abload.de/img/databaseschemex7sgy.png)
 The database schema had to undergo various changes until it reached its final form and met our requirements. Since we wanted to make it possible for users to join tournaments first (without having to join teams), the two tables “local teams” and “tournaments” are separated, but there are checks in place that verify that a user has joined the tournament before joining a team. It is possible to add guests to a team whose names will be stored in a separate table.  
 Brackets will be automatically generated on request and contain a “node_id” value, which resembles their position in the bracket tree via implicit numbering.  
-
 We set up the DB tables using Laravel’s database migration feature, which presents us some kind of version control for tables, columns, and constraints, making changes to existing tables easier to roll back.  
-
 When setting up the active record classes (eloquent models), we discovered that composite primary keys are not supported and had to alter the tables to have one artificial primary key per table.  
 
 ### Bracket-Tree generation:
@@ -65,9 +63,9 @@ Since the given number of teams at the start of a tournament is not always equal
 
 `i = number of teams available`  
 `n= number of nodes required for the next bigger, perfect binary tree`  
-`n = 2 * pow(2, ceil(log(x) / log(2))) -1` 
+`n = 2 * pow(2, ceil(log(x) / log(2))) -1`  
 
-The existing team ids will be randomly inserted into the leaf nodes, remaining leaf nodes will be left empty.
+The resulting leaf nodes have their 'team_id' set to that of a random, available team and remaining leaf nodes will be left empty.  
 
 ### REST-API:
 To access the persistence layer and back-end logic from the front end, a custom REST API with the following goals in mind was implemented:  
