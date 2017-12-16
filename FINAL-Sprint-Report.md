@@ -64,8 +64,8 @@ The numbering of the brackets starts at 0 (root node, a placeholder for the winn
 Since the given number of teams at the start of a tournament is not always equal to the number of leaf nodes in a perfect binary tree, a logarithmic change of base can be used to determine how many nodes are required to generate the next bigger tree:  
 
 `i = number of teams available`  
-n= number of nodes required for the next bigger, perfect binary tree  
-n = 2 * pow(2, ceil(log(x) / log(2))) -1  
+`n= number of nodes required for the next bigger, perfect binary tree`  
+`n = 2 * pow(2, ceil(log(x) / log(2))) -1` 
 
 The existing team ids will be randomly inserted into the leaf nodes, remaining leaf nodes will be left empty.
 
