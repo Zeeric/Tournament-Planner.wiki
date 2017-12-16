@@ -87,25 +87,25 @@ As of now, no checks regarding who called the API are made. This would require a
 # Software​ ​ Engineering​ ​ Code​ ​ of​ ​ Ethics​ ​ and​ ​ Professional​ ​ Practice​  
 **1.01. _Accept full responsibility for their own work._**  
 Through individual journals for each team member, GitHub’s commit history and limited usage of the ZenHub extension, full responsibility of completed tasks could be acknowledged.  
-2.01. _Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education._  
+**2.01. _Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education._**  
 When setting up the development environment with Laravel Homestead, important information about possible errors had to be exchanged. Tasks were designed to fit the individual areas of competence and could be solved combining existing knowledge and further research.  
 
-2.06. _Identify, document, collect evidence and report to the client or the employer promptly if, in their opinion, a project is likely to fail, to prove too expensive, to violate intellectual property law, or otherwise to be problematic_  
+**2.06. _Identify, document, collect evidence and report to the client or the employer promptly if, in their opinion, a project is likely to fail, to prove too expensive, to violate intellectual property law, or otherwise to be problematic_**  
 Our good ambitions, in the beginning, overshadowed the increasing unreliability of some team members, leading to failure of the project.  
 
-3.05. _Ensure an appropriate method is used for any project on which they work or propose to work._  
+**3.05. _Ensure an appropriate method is used for any project on which they work or propose to work._**  
 The scrum approach suggested frequent meetings, which were difficult to manage because of the difference in time zones. Keeping our journals up to date gave us an overview of time invested by individual team members.  
 
-4.03. _Maintain professional objectivity with respect to any software or related documents they are asked to evaluate._  
+**4.03. _Maintain professional objectivity with respect to any software or related documents they are asked to evaluate._**  
 Personal preference was not important when determining which technologies and software to use. Professional objectivity was kept even when unexpected problems and difficulties arose.  
 
-7.05. _Give a fair hearing to the opinions, concerns, or complaints of a colleague._  
+**7.05. _Give a fair hearing to the opinions, concerns, or complaints of a colleague._**  
 Concerns and opinions regarding technical details, in the beginning, could always be discussed in team meetings or answered with delay, but complaints about the reliability of team members were not taken seriously enough. 
 
-8.02. _Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time._  
+**8.02. _Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time._**  
 Given the fast-paced sprints and the amount of time spend on resolving merging issues, we were required to train and optimize the given abilities.  
 
-8.03. _Improve their ability to produce accurate, informative, and well-written documentation._  
+**8.03. _Improve their ability to produce accurate, informative, and well-written documentation._**  
 Especially when developing the custom REST API and designing the database schema, the ability to document/visualize the formation in the process was trained and improved.  
 
 # Teamwork Reflection
