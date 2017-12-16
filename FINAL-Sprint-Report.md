@@ -87,6 +87,7 @@ As of now, no checks regarding who called the API are made. This would require a
 # Software​ ​ Engineering​ ​ Code​ ​ of​ ​ Ethics​ ​ and​ ​ Professional​ ​ Practice​  
 **1.01. _Accept full responsibility for their own work._**  
 Through individual journals for each team member, GitHub’s commit history and limited usage of the ZenHub extension, full responsibility of completed tasks could be acknowledged.  
+
 **2.01. _Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education._**  
 When setting up the development environment with Laravel Homestead, important information about possible errors had to be exchanged. Tasks were designed to fit the individual areas of competence and could be solved combining existing knowledge and further research.  
 
@@ -118,9 +119,3 @@ It was essential to have everyone doing their job and to show reliability, but J
 In the end, it is a project where we could learn a lot from it. It’s hard work to manage a team which is across two continents and has no coordinator who has the overview of every step you make. You have to handle different types of people in a short time, which you don’t know before, and to be well tempered is sometimes not the best way to reach the goal.  
 If everybody would have stayed at the project and do their tasks reliable, it would have been easy to reach the goal and have a good working and looking web application.
 We really feel sorry for not having a running system and failed so much. 
-
-
-
-
-
-
